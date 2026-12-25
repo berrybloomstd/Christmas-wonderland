@@ -8,15 +8,15 @@ window.CW3_CUSTOMISATION = {
 
     photos: [
       {
-        photoPath: "assets/recipients/Dids/photo1.jpeg",
+        photoPath: "assets/recipients/dids/photo1.jpeg",
         caption: "A different story begins..."
       },
       {
-        photoPath: "assets/recipients/Dids/photo2.jpeg",
+        photoPath: "assets/recipients/dids/photo2.jpeg",
         caption: "Little moments, big memories."
       },
       {
-        photoPath: "assets/recipients/Dids/photo3.jpeg",
+        photoPath: "assets/recipients/dids/photo3.jpeg",
         caption: "Another memory to treasure."
       }
     ],
