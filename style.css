@@ -1903,61 +1903,52 @@ body[data-screen="letter-page"]::before {
   }
 }
 /* LETTER PAGE — FIXED DESKTOP VIEW */
+/* LETTER PAGE — DESKTOP SCROLL + ACTION BUTTONS */
 @media (min-width: 761px) {
-html:has(body.letter-open),
-body.letter-open {
-  height: 100dvh !important;
-  overflow: hidden !important;
-}
+  html:has(body.letter-open),
+  body.letter-open {
+    height: auto !important;
+    min-height: 100dvh !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
 
-#letter-page.is-reading .letter-parchment-desktop {
-  transform: scale(1.20);
-  transform-origin: center center;
-}
-/* Narrow the recipient area */
-#letter-page.is-reading .letter-letterhead {
-  left: 33%;
-  right: 27%;
-}
-
-/* Narrow and slightly shorten the letter text area */
-#letter-page.is-reading .letter-content {
-  top: 33%;
-  left: 25%;
-  right: 28%;
-  bottom: 16%;
-  overflow-y: scroll;
-  overflow-x: hidden;
-}
   body.letter-open main {
-    height: 100dvh !important;
-    min-height: 0 !important;
-    overflow: hidden !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    overflow: visible !important;
     padding: 0 !important;
   }
 
   body.letter-open #letter-page {
-    height: 100dvh !important;
-    min-height: 0 !important;
-    overflow: hidden !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    overflow: visible !important;
   }
 
   body.letter-open .letter-desk {
-    height: 100% !important;
-    min-height: 0 !important;
-    padding: 90px 28px 42px !important;
-    overflow: hidden !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    padding: 90px 28px 70px !important;
+    overflow: visible !important;
   }
 
-#letter-page.is-reading .letter-sheet {
-  top: auto !important;
-  width: min(62vw, 920px) !important;
-  max-height: calc(100dvh - 210px) !important;
- overflow: visible  !important;
-  transform: translateY(-120px) !important;
-}
-}
-/* MOBILE LETTER PAGE — PREVENT PAGE SCROLLING */
+  #letter-page.is-reading .letter-sheet {
+    top: auto !important;
+    width: min(62vw, 920px) !important;
+    max-height: none !important;
+    overflow: visible !important;
+    transform: translateY(-120px) !important;
+  }
+
+  #letter-page.is-reading .letter-actions {
+    position: relative !important;
+    bottom: auto !important;
+    left: auto !important;
+    margin: 24px auto 35px !important;
+    transform: none !important;
+  }
+}/* MOBILE LETTER PAGE — PREVENT PAGE SCROLLING */
 @media (max-width: 760px) {
   html:has(body.letter-open),
   body.letter-open {
