@@ -1,10 +1,10 @@
 // TEMPLATE: copy this file, rename it (example: friend2.js), then edit the details.
 window.CW3_CUSTOMISATION = {
   quick: {
-  "recipientName": "Cap",
+  "recipientName": "Captain madam",
   "password": "madam",
   "passwordHint": "The nickname i called u the most",
-  "greetingMessage": "Merry Christmas, Captain madam, Wishing you a day full of laughter, surprises, happiness and wonderful memories!",
+  "greetingMessage": "Merry Christmas, Captain, Wishing you a day full of laughter, surprises, happiness and wonderful memories!",
   "photos": [
     {
       "photoPath": "assets/recipients/cap/photo1.jpeg",

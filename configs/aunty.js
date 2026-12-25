@@ -7,16 +7,16 @@ window.CW3_CUSTOMISATION = {
   "greetingMessage": "Merry Christmas, Aunty! Wishing you a day full of laughter, surprises, happiness and wonderful memories!",
   "photos": [
     {
-      "photoPath": "assets/your-photo-1.jpg",
-      "caption": "assets/recipients/aunty/photo1.jpeg"
+      "photoPath":"assets/recipients/aunty/photo1.jpeg",
+      "caption": "A memory to cherish"
     },
     {
-      "photoPath": "assets/your-photo-2.jpg",
-      "caption": "assets/recipients/aunty/photo2.jpeg"
+      "photoPath": "assets/recipients/aunty/photo2.jpeg",
+      "caption": "Another memory to treasure"
     },
     {
-      "photoPath": "assets/your-photo-3.jpg",
-      "caption": "assets/recipients/aunty/photo3.jpeg"
+      "photoPath": "assets/recipients/aunty/photo3.jpeg",
+      "caption": "Some special memories"
     }
   ],
   "noteMessages": [
