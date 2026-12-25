@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eee6">
+  <meta name="description" content="A warm, illustrated Christmas story filled with memories and a letter made especially for you.">
+  <title>Christmas Wonderland — A Little Christmas Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="unlock">
+  <div class="soft-decor" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✧</span><span>♡</span></div>
+  <header class="topbar" id="site-header">
+    <a class="brand" href="#unlock" aria-label="Christmas Wonderland home">✦ A Little Christmas Magic</a>
+    <span class="top-note">sealed with love ♡</span>
+  </header>
+
+  <main id="experience">
+    <section class="screen active unlock-screen" id="unlock" aria-labelledby="unlock-title">
+      <div class="unlock-layout">
+        <div class="envelope-area" aria-label="A Christmas envelope with a lantern, evergreen, berries, baby's breath and lace">
+          <img class="envelope unlock-stilllife" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Unlock_Envelope_Composition.png" alt="A kraft Christmas envelope with a burgundy wax seal and ribbon, surrounded by lace, flowers and a glowing lantern">
+          <p class="envelope-caption">a little note,<br>wrapped with love ♡</p>
+        </div>
+        <div class="password-card">
+          <img class="card-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true">
+          <img class="unlock-botanical unlock-botanical-tl" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_TL.png" alt="" aria-hidden="true">
+          <img class="unlock-botanical unlock-botanical-tr" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_TR.png" alt="" aria-hidden="true">
+          <img class="unlock-botanical unlock-botanical-bl" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_BL.png" alt="" aria-hidden="true">
+          <img class="unlock-botanical unlock-botanical-br" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_BR.png" alt="" aria-hidden="true">
+          <p class="eyebrow">A tiny secret just for you</p>
+          <h1 id="unlock-title">A little surprise awaits...</h1>
+          <p class="unlock-copy">Enter the secret password to see what's waiting for you. ♡</p>
+          <form id="password-form" class="password-form">
+            <label class="sr-only" for="password-input">Secret password</label>
+            <div class="password-field"><span aria-hidden="true">♡</span><input id="password-input" type="password" placeholder="Enter password..." autocomplete="off" required></div>
+            <button class="unlock-button" type="submit">Unlock your surprise ♡</button>
+            <p class="password-hint" id="password-hint"></p>
+            <p class="password-feedback" id="password-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <p class="tiny-footer">A little love, a little sparkle, and lots of Christmas magic ✦</p>
+    </section>
+
+    <section class="screen" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-frame">
+        <img class="welcome-stars" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/02_Welcome/X01_Welcome_Gold_Star_Accents.png" alt="" aria-hidden="true">
+        <img class="welcome-botanical welcome-botanical-tl" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_TL.png" alt="" aria-hidden="true">
+        <img class="welcome-botanical welcome-botanical-tr" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_TR.png" alt="" aria-hidden="true">
+        <img class="welcome-botanical welcome-botanical-bl" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_BL.png" alt="" aria-hidden="true">
+        <img class="welcome-botanical welcome-botanical-br" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Botanical_Corner_BR.png" alt="" aria-hidden="true">
+        <p class="eyebrow">A little festive magic for you</p>
+        <h1 id="welcome-title" class="welcome-heading">Welcome to<br>Christmas Wonderland</h1>
+        <p class="welcome-name" id="welcome-name" aria-label="Recipient name"></p>
+        <img class="welcome-cottage" src="assets/snowy-cottage.png" alt="A warmly lit snowy cottage between evergreen trees">
+        <button class="primary" type="button" data-go="intro">Let's begin <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="tiny-footer">A little love, a little sparkle, and lots of Christmas magic ✦</p>
+    </section>
+
+    <section class="screen" id="intro" aria-labelledby="intro-title">
+      <div class="intro-frame">
+       <div class="intro-art">
+  <picture>
+    <source
+      media="(max-width: 760px)"
+      srcset="assets/intro-mobile-window.webp"
+    >
+    <img
+      src="assets/intro-winter-window-vintage.webp"
+      alt="A festive winter window"
+    >
+  </picture>
+</div>
+ <div class="intro-copy">
+          <p class="eyebrow">A little festive magic for you</p>
+          <h2 id="intro-title" class="welcome-heading">Merry<br>Christmas!</h2>
+          <p class="intro-note">A little Christmas magic, some warm wishes and a whole lot of love are waiting.</p>
+          <button class="primary" type="button" data-go="question">Wanna see what's there for you? <span aria-hidden="true">→</span></button>
+        <img
+  class="intro-bow"
+  src="assets/intro-bottom-bow.png"
+  alt=""
+  aria-hidden="true"
+/>
+</div>
+      </div>
+      <img
+  class="intro-corner intro-corner-left"
+  src="assets/intro-top-left-greenery.png"
+  alt=""
+  aria-hidden="true"
+/>
+
+<img
+  class="intro-corner intro-corner-right"
+  src="assets/intro-top-left-greenery.png"
+  alt=""
+  aria-hidden="true"
+/>
+      <p class="tiny-footer">Made with a little extra Christmas magic ✦</p>
+    </section>
+
+    <section class="screen question-screen" id="question" aria-labelledby="question-title">
+      <div class="question-scene">
+        <img class="question-frame-art" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/04_Are_You_Ready/X02_Are_You_Ready_Gold_Frame.png" alt="" aria-hidden="true">
+        <img
+  class="question-frame-art-mobile"
+  src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/04_Are_You_Ready/X02_Are_You_Ready_Gold_Frame_Mobile.png"
+  alt=""
+  aria-hidden="true"
+>
+        <img class="question-gift-art" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/04_Are_You_Ready/A04_Are_You_Ready_Gift_Floral_Composition.png" alt="A festive present nestled among Christmas flowers">
+        <img class="question-botanical" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/04_Are_You_Ready/X03_Are_You_Ready_Right_Botanical_Decoration.png" alt="" aria-hidden="true">
+        <div class="question-copy">
+          <p class="eyebrow">Okay, quick question...</p>
+          <h2 id="question-title">Sooo, are you ready for your surprise?</h2>
+          <p class="body-copy">It's got a little Christmas magic, some warm wishes and a whole lot of love!</p>
+          <img class="question-ornament" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/04_Are_You_Ready/X04_Are_You_Ready_Central_Gold_Ornament.png" alt="" aria-hidden="true">
+          <div class="button-row">
+            <button class="primary" id="yes-button" type="button">YESSS, show me! 🎁</button>
+            <button class="secondary" id="not-yet" type="button">NO 🙃</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="popup-backdrop" id="no-popup-backdrop" hidden>
+      <section class="no-popup" id="no-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-describedby="popup-supporting">
+        <img class="popup-panel" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/05_NO_Popup/X05_NO_Popup_Parchment_Panel.png" alt="" aria-hidden="true">
+        <img class="popup-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/05_NO_Popup/X06_NO_Popup_Bow_and_Greenery.png" alt="" aria-hidden="true">
+        <img class="popup-gold" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/05_NO_Popup/X07_NO_Popup_Gold_Details.png" alt="" aria-hidden="true">
+        <div class="popup-copy">
+          <p class="popup-sparkle" aria-hidden="true">✦</p>
+          <h2 id="popup-title">Are you sure? 🥺</h2>
+          <p id="popup-supporting" class="popup-supporting">Come on, there's a little surprise waiting for you! ♡</p>
+          <div class="cat-reaction" id="cat-reaction" aria-live="polite" hidden>
+            <div class="cat-face" id="cat-face" aria-hidden="true">😿</div>
+            <p id="cat-message">Aww... you don't wanna? 🥺</p>
+          </div>
+          <div class="popup-actions">
+            <button class="secondary popup-repeat" id="popup-repeat-no" type="button" aria-label="No, show the next reaction">NO 🙃</button>
+            <button class="primary popup-confirm" id="popup-confirm" type="button">Okay, let's see! ♡</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="screen reveal-screen" id="reveal" aria-labelledby="reveal-title">
+      <div class="reveal-scene">
+    <img class="reveal-corner reveal-corner-tl"
+     src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/06_Reveal/reveal-gold-corner.png" alt="">
+
+<img class="reveal-corner reveal-corner-tr"
+     src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/06_Reveal/reveal-gold-corner.png" alt="">
+
+<img class="reveal-corner reveal-corner-bl"
+     src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/06_Reveal/reveal-gold-corner.png" alt="">
+
+<img class="reveal-corner reveal-corner-br"
+     src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/06_Reveal/reveal-gold-corner.png" alt="">  <div class="reveal-card">
+          <img class="reveal-ribbon" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true">
+          <p class="eyebrow">A little something from the heart</p>
+          <h2 id="reveal-title">Merry Christmas, <span data-name></span>! ♡</h2>
+          <p class="body-copy" data-message></p>
+          <div class="divider" aria-hidden="true">✦　♡　✦</div>
+          <button class="primary" type="button" data-go="memories">Wait... there's more! <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen memories-screen" id="memories" aria-labelledby="memories-title">
+      <img class="memory-corner memory-corner-tl" src="assets/memories/MEMORY_Corner_Top_Left.png" alt="" aria-hidden="true">
+      <img class="memory-corner memory-corner-tr" src="assets/memories/MEMORY_Corner_Top_Right_Mirrored.png" alt="" aria-hidden="true">
+      <img class="memory-corner memory-corner-bl" src="assets/memories/MEMORY_Corner_Bottom_Left.png" alt="" aria-hidden="true">
+      <img class="memory-corner memory-corner-br" src="assets/memories/MEMORY_Corner_Bottom_Right.png" alt="" aria-hidden="true">
+      <div class="scrapbook-shell">
+        <div class="scrapbook-heading"><img class="heading-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><h2 id="memories-title">Photos &amp; Memories</h2><p>A little collection of our special moments ♡</p></div>
+        <div class="memory-grid" id="memory-grid">
+          <article class="memory-item photo-item"><div class="polaroid"><div class="photo-placeholder photo-tree"><span aria-hidden="true">🎄</span><small>Your photo</small></div><span class="photo-caption"></span></div></article>
+          <article class="memory-item note-item"><button class="flip-note" type="button" aria-label="Open this note" aria-pressed="false"><span class="note-front"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-heart" aria-hidden="true">♥</span><small>Tap to open</small></span><span class="note-back"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-copy"></span></span></button></article>
+          <article class="memory-item photo-item"><div class="polaroid"><div class="photo-placeholder photo-kitty"><span aria-hidden="true">🐱</span><small>Your photo</small></div><span class="photo-caption"></span></div></article>
+          <article class="memory-item note-item"><button class="flip-note" type="button" aria-label="Open this note" aria-pressed="false"><span class="note-front"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-heart" aria-hidden="true">♥</span><small>Tap to open</small></span><span class="note-back"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-copy"></span></span></button></article>
+          <article class="memory-item photo-item"><div class="polaroid"><div class="photo-placeholder photo-town"><span aria-hidden="true">🏘️</span><small>Your photo</small></div><span class="photo-caption"></span></div></article>
+          <article class="memory-item note-item"><button class="flip-note" type="button" aria-label="Open this note" aria-pressed="false"><span class="note-front"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-heart" aria-hidden="true">♥</span><small>Tap to open</small></span><span class="note-back"><img class="note-bow" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png" alt="" aria-hidden="true"><span class="note-copy"></span></span></button></article>
+        </div>
+        <div class="photo-upload"><label for="memory-photos">＋ Add your photos</label><input id="memory-photos" type="file" accept="image/*" multiple><p>Choose a few pictures to preview them in your scrapbook.</p></div>
+        <div class="scrapbook-footer">
+          <p>Eat lots of treats, enjoy the little things, and have yourself a magical Christmas! ❤️</p>
+          <button class="letter-entry" type="button" data-go="letter-page">A letter, just for you <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letter-page" aria-labelledby="letter-title">
+      <div class="letter-desk">
+        <img class="letter-corner letter-corner-desktop letter-corner-tl" src="assets/letter/letter-desktop-top_left.webp" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-desktop letter-corner-tr" src="assets/letter/letter-desktop-top_right.webp" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-desktop letter-corner-bl" src="assets/letter/letter-desktop-bottom_left.webp" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-desktop letter-corner-br" src="assets/letter/letter-desktop-bottom_right.webp" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-mobile letter-corner-tl" src="assets/letter/letter-mobile-top_left.png" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-mobile letter-corner-tr" src="assets/letter/letter-mobile-top_right.png" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-mobile letter-corner-bl" src="assets/letter/letter-mobile-bottom_left.png" alt="" aria-hidden="true">
+        <img class="letter-corner letter-corner-mobile letter-corner-br" src="assets/letter/letter-mobile-bottom_right.png" alt="" aria-hidden="true">
+        <div class="letter-heading-wrap">
+          <h2 id="letter-title">A Letter Crafted Especially for You</h2>
+          <div class="letter-flourish" aria-hidden="true">— ❧ ♡ ❧ —</div>
+        </div>
+        <button class="letter-envelope" id="letter-envelope" type="button" aria-label="Tap to open your Christmas letter. Double-tap to open it right away.">
+          <img class="envelope-art envelope-closed" src="assets/images/cw-letter-envelope-closed.png" alt="" aria-hidden="true">
+          <img class="envelope-art envelope-open" src="assets/images/cw-letter-envelope-open.png" alt="" aria-hidden="true">
+          <span class="envelope-seal-wrap" aria-hidden="true"><img class="envelope-seal" src="CW3_Final_Approved_Asset_Package%20(2)/CW3_Final_Approved_Assets/07_Letter_Page/A06B_Letter_Page_Berrybloom_Wax_Seal.png" alt=""></span>
+          <span class="envelope-prompt">Tap to open your letter ♡</span>
+        </button>
+        <article class="letter-sheet" id="letter-sheet" aria-label="Christmas letter" hidden>
+          <img class="letter-parchment-art letter-parchment-desktop" src="assets/letter/letter-parchment-desktop.png" alt="" aria-hidden="true">
+          <img class="letter-parchment-art letter-parchment-mobile" src="assets/letter/letter-parchment-mobile.png" alt="" aria-hidden="true">
+          <div class="letter-letterhead"><span class="letter-recipient" id="letter-recipient"></span></div>
+          <div class="letter-content" id="letter-content"></div>
+        </article>
+        <div class="letter-actions" id="letter-actions" hidden>
+          <button class="letter-button" id="read-again" type="button"><span aria-hidden="true">↻</span> Read Again</button>
+          <button class="letter-button" id="return-to-memories" type="button"><span aria-hidden="true">⌂</span> Return to Memories</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="cursor-layer" id="cursor-layer" aria-hidden="true"></div>
+  <script src="customize.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
