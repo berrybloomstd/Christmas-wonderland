@@ -1,0 +1,17 @@
+CW3 FINAL APPROVED ASSET PACKAGE
+
+This package contains separate image files, not a combined contact sheet.
+
+IMPORTANT IMPLEMENTATION NOTES
+1. A04_Are_You_Ready_Gift_Floral_Composition.png is the ORIGINAL pre-review image, explicitly selected by the user as final. Ignore later A04 revisions.
+2. A03_Reveal_Golden_Corner_Set.png is the approved subtle gold corner set. Use only on Reveal; omit the larger botanical plants crossed out by the user.
+3. A06_Letter_Page_Antique_Envelope.png is approved as the base envelope. Overlay A06B_Letter_Page_Berrybloom_Wax_Seal.png over its existing seal; preserve transparency, perspective, scale and lighting.
+4. X08 Reveal extra decoration is CSS-only; do not create another image.
+5. BG-05 NO Popup background is not a separate image: reuse the Are You Ready scene with a dimmed backdrop and the separate popup panel.
+6. BG-03/other background files are background artwork only. Keep all text, buttons, inputs and interactive elements as live HTML/CSS.
+7. Shared existing assets and Memories photos are included for reuse; do not replace them without a reason.
+8. Intro and Welcome should follow the user's marked reference: warm cream/peach colours and restrained, light botanical details. Do not add the two larger plants crossed out in the reference.
+9. Only Public Edition letter references are included. Personal Edition reference is intentionally excluded.
+
+FOLDER GUIDE
+01 Unlock | 02 Welcome | 03 Intro | 04 Are You Ready | 05 NO Popup | 06 Reveal | 07 Letter Page | 08 Shared Existing Assets | 09 Public References

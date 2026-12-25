@@ -1,0 +1,46 @@
+CW3 FINAL ASSET FILE INVENTORY
+
+01_Unlock/BG-01_Unlock_Background.png — 1672 x 941 | RGB
+02_Welcome/A02_Welcome_Botanical_Corner_Decorations.png — 1536 x 1024 | RGBA
+02_Welcome/BG-02_Welcome_Background.png — 1671 x 941 | RGB
+02_Welcome/X01_Welcome_Gold_Star_Accents.png — 1536 x 1024 | RGBA
+03_Intro/BG-03_Intro_Background.png — 1671 x 941 | RGB
+04_Are_You_Ready/A04_Are_You_Ready_Gift_Floral_Composition.png — 1513 x 1039 | RGBA
+04_Are_You_Ready/BG-04_Are_You_Ready_Background.png — 1670 x 941 | RGB
+04_Are_You_Ready/X02_Are_You_Ready_Gold_Frame.png — 1670 x 942 | RGBA
+04_Are_You_Ready/X03_Are_You_Ready_Right_Botanical_Decoration.png — 1536 x 1024 | RGBA
+04_Are_You_Ready/X04_Are_You_Ready_Central_Gold_Ornament.png — 2172 x 724 | RGBA
+05_NO_Popup/X05_NO_Popup_Parchment_Panel.png — 1536 x 1024 | RGBA
+05_NO_Popup/X06_NO_Popup_Bow_and_Greenery.png — 2172 x 724 | RGBA
+05_NO_Popup/X07_NO_Popup_Gold_Details.png — 2172 x 724 | RGBA
+06_Reveal/A03_Reveal_Golden_Corner_Set.png — 1536 x 1024 | RGBA
+06_Reveal/BG-06_Reveal_Background.png — 1670 x 941 | RGB
+07_Letter_Page/A06B_Letter_Page_Berrybloom_Wax_Seal.png — 1536 x 1024 | RGBA
+07_Letter_Page/A06_Letter_Page_Antique_Envelope.png — 1536 x 1024 | RGBA
+07_Letter_Page/A07_Letter_Page_Quill_and_Inkwell.png — 1536 x 1024 | RGBA
+07_Letter_Page/A08_Letter_Page_Postage_Stamp.png — 1536 x 1024 | RGBA
+07_Letter_Page/A09_Letter_Page_Botanical_Details.png — 1536 x 1024 | RGBA
+07_Letter_Page/BG-08_Letter_Page_Walnut_Desk_Background.png — 1672 x 941 | RGB
+07_Letter_Page/X09_Letter_Page_Cream_Burgundy_Gift_Tag.png — 1536 x 1024 | RGBA
+08_Shared_Existing_Assets/Intro_Winter_Window_Vintage.png — 1208 x 1302 | RGBA
+08_Shared_Existing_Assets/Memories_Photo_1.jpeg — 500 x 350 | RGB
+08_Shared_Existing_Assets/Memories_Photo_2.jpeg — 452 x 678 | RGB
+08_Shared_Existing_Assets/Memories_Photo_3.jpeg — 547 x 365 | RGB
+08_Shared_Existing_Assets/Shared_Botanical_Corner_BL.png — 1448 x 1086 | RGBA
+08_Shared_Existing_Assets/Shared_Botanical_Corner_BR.png — 1448 x 1086 | RGBA
+08_Shared_Existing_Assets/Shared_Botanical_Corner_TL.png — 1448 x 1086 | RGBA
+08_Shared_Existing_Assets/Shared_Botanical_Corner_TR.png — 1448 x 1086 | RGBA
+08_Shared_Existing_Assets/Shared_Burgundy_Velvet_Bow.png — 1774 x 887 | RGBA
+08_Shared_Existing_Assets/Shared_Cream_Paper_Grain_Tile.png — 1254 x 1254 | RGB
+08_Shared_Existing_Assets/Shared_Vintage_Gift.png — 1448 x 1086 | RGBA
+08_Shared_Existing_Assets/Unlock_Envelope_Composition.png — 1402 x 1122 | RGBA
+08_Shared_Existing_Assets/Welcome_Snowy_Cottage.png — 1774 x 887 | RGBA
+09_References_and_Notes/01_Desktop_Letter_Page.png — 1536 x 1024 | RGB
+09_References_and_Notes/01_Public_Edition — reference/document
+09_References_and_Notes/02_Mobile_Letter_Page.png — 1290 x 1219 | RGB
+09_References_and_Notes/03_Mobile_Button_Layout_Reference.png — 1086 x 1448 | RGB
+09_References_and_Notes/A Little Christmas Surprise.png — 1672 x 940 | RGB
+09_References_and_Notes/A Vintage Christmas Surprise Invitation.png — 1536 x 1024 | RGB
+09_References_and_Notes/Christmas Wonderland Design References.png — 1536 x 1024 | RGB
+09_References_and_Notes/README.txt.docx — reference/document
+09_References_and_Notes/Vintage Christmas Surprise Popup.png — 1536 x 1024 | RGB
