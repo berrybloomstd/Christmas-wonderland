@@ -4,7 +4,7 @@ window.CW3_CUSTOMISATION = {
   "recipientName": "Cap",
   "password": "madam",
   "passwordHint": "The nickname i called u the most",
-  "greetingMessage": "Merry Christmas, Cap, Wishing you a day full of laughter, surprises, happiness and wonderful memories!",
+  "greetingMessage": "Merry Christmas, Captain madam, Wishing you a day full of laughter, surprises, happiness and wonderful memories!",
   "photos": [
     {
       "photoPath": "assets/recipients/cap/photo1.jpeg",
