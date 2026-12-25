@@ -15,7 +15,13 @@ const QUICK_CUSTOMISATION = {
     "You make every Christmas special! ♡",
     "I'm so grateful to have you in my life. ♡",
     "Here's to more Christmases together! ♡"
-  ]
+  ],
+  // Each recipient can choose a different track and volume here.
+  music: {
+    enabled: true,
+    src: "assets/music/christmas-song.mp3",
+    volume: 0.35
+  }
 };
 // ================== END QUICK CUSTOMISATION ==================
 
@@ -45,6 +51,71 @@ const letterActions = byId("letter-actions");
 const letterRecipient = byId("letter-recipient");
 const letterOutput = byId("letter-content");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+// Persistent background music: one audio element stays alive while screens change.
+const backgroundMusic = byId("background-music");
+const musicToggle = byId("music-toggle");
+const musicToggleLabel = musicToggle.querySelector(".music-toggle-label");
+const musicSettings = QUICK_CUSTOMISATION.music || {};
+let musicStarted = false;
+
+function updateMusicButton(isPlaying) {
+  musicToggle.setAttribute("aria-pressed", String(isPlaying));
+  musicToggle.setAttribute(
+    "aria-label",
+    isPlaying ? "Pause background music" : "Play background music"
+  );
+  musicToggleLabel.textContent = isPlaying ? "Music on" : "Music off";
+  musicToggle.classList.toggle("is-playing", isPlaying);
+}
+
+async function startBackgroundMusic() {
+  if (!musicSettings.enabled || !musicSettings.src) return;
+
+  if (!backgroundMusic.src) {
+    backgroundMusic.src = musicSettings.src;
+    backgroundMusic.volume = Math.min(1, Math.max(0, Number(musicSettings.volume ?? 0.35)));
+  }
+
+  musicToggle.hidden = false;
+
+  try {
+    await backgroundMusic.play();
+    musicStarted = true;
+    updateMusicButton(true);
+  } catch (error) {
+    // Some browsers may still block playback; the visible button lets the
+    // visitor start it with a direct click.
+    musicStarted = false;
+    updateMusicButton(false);
+  }
+}
+
+musicToggle.addEventListener("click", async () => {
+  if (!backgroundMusic.src) {
+    await startBackgroundMusic();
+    return;
+  }
+
+  if (backgroundMusic.paused) {
+    try {
+      await backgroundMusic.play();
+      musicStarted = true;
+      updateMusicButton(true);
+    } catch (error) {
+      updateMusicButton(false);
+    }
+  } else {
+    backgroundMusic.pause();
+    musicStarted = false;
+    updateMusicButton(false);
+  }
+});
+
+backgroundMusic.addEventListener("ended", () => {
+  // The audio element is configured to loop; this is a defensive UI update.
+  updateMusicButton(!backgroundMusic.paused);
+});
 
 byId("welcome-name").textContent = QUICK_CUSTOMISATION.recipientName;
 document.querySelectorAll("[data-name]").forEach(el => { el.textContent = QUICK_CUSTOMISATION.recipientName; });
@@ -96,6 +167,8 @@ passwordForm.addEventListener("submit", event => {
     return;
   }
   passwordFeedback.textContent = "Yay! Your surprise is opening... ♡";
+  // Start from the successful form interaction so browser autoplay policies allow it.
+  startBackgroundMusic();
   passwordInput.disabled = true;
   passwordForm.querySelector("button").disabled = true;
   unlockScreen.classList.add("opening");
