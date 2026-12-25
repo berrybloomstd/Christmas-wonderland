@@ -1,36 +1,15 @@
-// ==================== QUICK CUSTOMISATION ====================
-// Edit these values for the password gate and Memories scrapbook.
-// Photo paths are relative to index.html. Leave a path empty to keep its illustration.
-const QUICK_CUSTOMISATION = {
-  recipientName: "Alex",
-  password: "pink",
-  passwordHint: "Hint: Your favourite colour...",
-  greetingMessage: "Hope your Christmas is filled with happy moments, endless laughter, yummy treats and memories you'll cherish forever!",
-  photos: [
-    { photoPath: "assets/christmaspic1.jpeg", caption: "Our favourite memory" },
-    { photoPath: "assets/christmaspic2.jpeg", caption: "A little bit of joy" },
-    { photoPath: "assets/christmaspic3.jpeg", caption: "A memory to keep" }
-  ],
-  noteMessages: [
-    "You make every Christmas special! ♡",
-    "I'm so grateful to have you in my life. ♡",
-    "Here's to more Christmases together! ♡"
-  ],
-  // Each recipient can choose a different track and volume here.
-  music: {
-    enabled: true,
-    src: "assets/music/christmas-song.mp3",
-    volume: 0.35
-  }
-};
-// ================== END QUICK CUSTOMISATION ==================
-
-const letterContent = window.LETTER_CUSTOMISATION || {
-  recipientName: "[Recipient Name]",
+// Recipient settings are loaded by config-loader.js before this file.
+const QUICK_CUSTOMISATION = window.CW3_CUSTOMISATION?.quick || {};
+if (!window.CW3_CUSTOMISATION) {
+  console.error("Christmas Wonderland: recipient configuration was not loaded.");
+}
+const letterContent = window.CW3_CUSTOMISATION?.letter || window.LETTER_CUSTOMISATION || {
+  recipientName: QUICK_CUSTOMISATION.recipientName || "[Recipient Name]",
   paragraphs: [],
   closingMessage: "With lots of love,",
   senderName: "[Sender Name]"
 };
+
 
 const byId = id => document.getElementById(id);
 const passwordForm = byId("password-form");
